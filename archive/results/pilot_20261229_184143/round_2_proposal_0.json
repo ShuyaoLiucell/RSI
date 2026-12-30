@@ -1,0 +1,3 @@
+{
+  "raw": "[\n    {\n        \"answer_instruction\": \"Carefully review the medical image and question. Provide a clear yes or no response based on the visible evidence.\",\n        \"revision_instruction\": \"Double-check the proposed answer with the provided image and question. Ensure the answer is supported by the visual evidence before confirming.\"\n    },\n    {\n        \"answer_instruction\": \"Analyze the medical image thoroughly to determine if the condition or feature mentioned in the question is present. Respond with a definitive yes or no.\",\n        \"revision_instruction\": \"Verify the accuracy of the proposed answer by comparing it with the image and question. Confirm that the answer is justified by the visual data.\"\n    }\n]"
+}

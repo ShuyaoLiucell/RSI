@@ -1,0 +1,454 @@
+{
+  "dev": [
+    {
+      "id": "dev_1348",
+      "group_id": "260",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab260/source.jpg",
+      "question": "Does the picture contain liver?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_1749",
+      "group_id": "290",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab290/source.jpg",
+      "question": "Does the picture contain lung?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_1787",
+      "group_id": "294",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab294/source.jpg",
+      "question": "Does the picture contain spleen?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_1976",
+      "group_id": "310",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab310/source.jpg",
+      "question": "Is the lung normal appearing?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_2013",
+      "group_id": "316",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab316/source.jpg",
+      "question": "Is this a X-Ray?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_2182",
+      "group_id": "33",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab33/source.jpg",
+      "question": "Does the kidneys look abnormal?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_226",
+      "group_id": "137",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab137/source.jpg",
+      "question": "Are there abnormalities in this image?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_2295",
+      "group_id": "339",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab339/source.jpg",
+      "question": "Is this a study of the neck?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_2415",
+      "group_id": "352",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab352/source.jpg",
+      "question": "Can mass be observed on the lower right lung in this picture?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_2443",
+      "group_id": "355",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab355/source.jpg",
+      "question": "Is/Are there abnormalities in the patient's right lung?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_2562",
+      "group_id": "368",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab368/source.jpg",
+      "question": "Can cardiomegaly be observed on the left lung in this picture?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_2590",
+      "group_id": "37",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab37/source.jpg",
+      "question": "Is the liver healthy?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_2675",
+      "group_id": "377",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab377/source.jpg",
+      "question": "Does the patient have any abnormalities?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_2702",
+      "group_id": "381",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab381/source.jpg",
+      "question": "Does the lung look abnormal?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_2828",
+      "group_id": "393",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab393/source.jpg",
+      "question": "Is/Are there abnormalities in the patient's left lung?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_3180",
+      "group_id": "430",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab430/source.jpg",
+      "question": "Is this image taken via X-Ray?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_3334",
+      "group_id": "446",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab446/source.jpg",
+      "question": "Is this a study of the pelvic cavity?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_3400",
+      "group_id": "456",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab456/source.jpg",
+      "question": "Is this an MRI image with T1 weighted?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_3758",
+      "group_id": "515",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab515/source.jpg",
+      "question": "Is this a study of the neck?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_3823",
+      "group_id": "526",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab526/source.jpg",
+      "question": "Is this image taken via X-Ray?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_3993",
+      "group_id": "55",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab55/source.jpg",
+      "question": "Does the picture contain brian?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_409",
+      "group_id": "165",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab165/source.jpg",
+      "question": "Is the lung healthy?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_4128",
+      "group_id": "568",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab568/source.jpg",
+      "question": "Does the larynx appear in the image?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_4185",
+      "group_id": "574",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab574/source.jpg",
+      "question": "Does the ears exist in this picture?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_434",
+      "group_id": "168",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab168/source.jpg",
+      "question": "Is the lung healthy?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_4355",
+      "group_id": "595",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab595/source.jpg",
+      "question": "Is this a coronal plane?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_4361",
+      "group_id": "596",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab596/source.jpg",
+      "question": "Is this a study of the abdomen?",
+      "answer": "no"
+    },
+    {
+      "id": "dev_444",
+      "group_id": "171",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab171/source.jpg",
+      "question": "Does this image look abnormal?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_479",
+      "group_id": "176",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab176/source.jpg",
+      "question": "Does this image look abnormal?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_518",
+      "group_id": "181",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab181/source.jpg",
+      "question": "Does this image look abnormal?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_535",
+      "group_id": "183",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab183/source.jpg",
+      "question": "Does this image look abnormal?",
+      "answer": "yes"
+    },
+    {
+      "id": "dev_821",
+      "group_id": "211",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab211/source.jpg",
+      "question": "Does this image look normal?",
+      "answer": "no"
+    }
+  ],
+  "val": [
+    {
+      "id": "val_10078",
+      "group_id": "258",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab258/source.jpg",
+      "question": "Does the picture contain heart?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10162",
+      "group_id": "307",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab307/source.jpg",
+      "question": "Is this a study of the chest?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10171",
+      "group_id": "309",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab309/source.jpg",
+      "question": "Is this image taken via X-Ray?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10210",
+      "group_id": "324",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab324/source.jpg",
+      "question": "Can mass be observed on the left lung in this picture?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10225",
+      "group_id": "330",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab330/source.jpg",
+      "question": "Can mass be observed on the lower right lung in this picture?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10277",
+      "group_id": "349",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab349/source.jpg",
+      "question": "Can pneumonia be observed on the lower right lung in this picture?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10313",
+      "group_id": "359",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab359/source.jpg",
+      "question": "Is this image taken via CT?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10321",
+      "group_id": "359",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab359/source.jpg",
+      "question": "Does the lung look abnormal?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10335",
+      "group_id": "360",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab360/source.jpg",
+      "question": "Is the lung healthy?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10394",
+      "group_id": "383",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab383/source.jpg",
+      "question": "Is this a study of the chest?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10411",
+      "group_id": "391",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab391/source.jpg",
+      "question": "Is the lung abnormal?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10412",
+      "group_id": "391",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab391/source.jpg",
+      "question": "Can cardiomegaly be observed in this picture?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10473",
+      "group_id": "418",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab418/source.jpg",
+      "question": "Is this a study of the chest?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10521",
+      "group_id": "426",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab426/source.jpg",
+      "question": "Is there an esophagus in this image?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10522",
+      "group_id": "426",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab426/source.jpg",
+      "question": "Does the humerus head exist in this picture?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10537",
+      "group_id": "455",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab455/source.jpg",
+      "question": "Is this a CT scan?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10559",
+      "group_id": "458",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab458/source.jpg",
+      "question": "Is this a study of the head?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10572",
+      "group_id": "460",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab460/source.jpg",
+      "question": "Is this image taken via MRI?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10573",
+      "group_id": "460",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab460/source.jpg",
+      "question": "Is this an MRI image with T1 weighted?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10641",
+      "group_id": "499",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab499/source.jpg",
+      "question": "Is this a study of the pelvic cavity?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10654",
+      "group_id": "505",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab505/source.jpg",
+      "question": "Is this an MRI image with T2 weighted?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10658",
+      "group_id": "505",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab505/source.jpg",
+      "question": "Is this a study of the head?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10663",
+      "group_id": "510",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab510/source.jpg",
+      "question": "Is this an MRI image with T1 weighted?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10674",
+      "group_id": "517",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab517/source.jpg",
+      "question": "Is this a study of the head?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10699",
+      "group_id": "536",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab536/source.jpg",
+      "question": "Does the temporal lobe appear in this image?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10709",
+      "group_id": "540",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab540/source.jpg",
+      "question": "Is this a study of the abdomen?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_10755",
+      "group_id": "555",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab555/source.jpg",
+      "question": "Does the ears exist in this picture?",
+      "answer": "no"
+    },
+    {
+      "id": "val_10839",
+      "group_id": "613",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab613/source.jpg",
+      "question": "Are/Is there kidneys in the picture?",
+      "answer": "no"
+    },
+    {
+      "id": "val_9838",
+      "group_id": "0",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab0/source.jpg",
+      "question": "Are there abnormalities in this image?",
+      "answer": "no"
+    },
+    {
+      "id": "val_9840",
+      "group_id": "0",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab0/source.jpg",
+      "question": "Does the picture contain liver?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_9850",
+      "group_id": "10",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab10/source.jpg",
+      "question": "Does the picture contain liver?",
+      "answer": "yes"
+    },
+    {
+      "id": "val_9932",
+      "group_id": "170",
+      "image": "/root/autodl-fs/datasets/Slake1.0/imgs/xmlab170/source.jpg",
+      "question": "Is the lung healthy?",
+      "answer": "no"
+    }
+  ]
+}

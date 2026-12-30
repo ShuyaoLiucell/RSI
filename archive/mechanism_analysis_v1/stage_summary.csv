@@ -1,0 +1,4 @@
+﻿method,n,first_correct,final_correct,first_accuracy,final_accuracy,revision_repairs,revision_damages,revision_net_correct,changed_predictions,first_invalid,final_invalid,false_positive,false_negative
+fixed,200,166,164,0.83,0.82,1,3,-2,4,0,0,14,22
+feedback,200,161,161,0.805,0.805,0,0,0,0,0,0,10,29
+no_feedback,200,164,164,0.82,0.82,0,0,0,0,0,0,14,22

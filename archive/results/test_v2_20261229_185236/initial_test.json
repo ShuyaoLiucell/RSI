@@ -1,0 +1,1608 @@
+{
+  "complete": true,
+  "n": 200,
+  "accuracy": 0.82,
+  "invalid": 0,
+  "records": [
+    {
+      "id": "test_11938",
+      "question": "Does the picture contain liver?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_11939",
+      "question": "Does the picture contain lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_11940",
+      "question": "Does the picture contain heart?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_11942",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_11949",
+      "question": "Does the picture contain liver?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_11950",
+      "question": "Does the picture contain lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_11959",
+      "question": "Does the picture contain liver?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_11963",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_11975",
+      "question": "Is there any abnormality in the spleen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_11976",
+      "question": "Does the liver look normal?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_11982",
+      "question": "Are there abnormalities in this image?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "Yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_11989",
+      "question": "Are there abnormalities in this image?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "Yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12003",
+      "question": "Are there abnormalities in this image?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "Yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12007",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12011",
+      "question": "Are there abnormalities in this image?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12025",
+      "question": "Does this image look normal?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12029",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12036",
+      "question": "Does this image look normal?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12037",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12045",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12063",
+      "question": "Does the liver look normal ?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12064",
+      "question": "Does the kidney look abnormal?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12065",
+      "question": "Do the spleen look abnormal?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12068",
+      "question": "Does this image look abnormal?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "Yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12073",
+      "question": "Are there abnormalities in this image?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "Yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12078",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12079",
+      "question": "Does the picture contain kidney?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12080",
+      "question": "Does the picture contain spleen?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12082",
+      "question": "Does the picture contain heart?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12085",
+      "question": "Is the liver healthy?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12092",
+      "question": "Does this image look normal?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12096",
+      "question": "Does the picture contain kidney?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12097",
+      "question": "Does the picture contain spleen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12099",
+      "question": "Does the picture contain heart?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12101",
+      "question": "Is the liver healthy?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12109",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12110",
+      "question": "Does the picture contain kidney?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12111",
+      "question": "Does the picture contain spleen?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12124",
+      "question": "Does the picture contain kidney?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12125",
+      "question": "Does the picture contain spleen?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12132",
+      "question": "Does this image look normal?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12133",
+      "question": "Does the picture contain lung?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12134",
+      "question": "Does the picture contain heart?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12141",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12143",
+      "question": "Does the picture contain spleen?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12147",
+      "question": "Does this image look normal?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12148",
+      "question": "Does the picture contain lung?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12149",
+      "question": "Does the picture contain heart?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12158",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12159",
+      "question": "Does the picture contain kidney?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12164",
+      "question": "Does the picture contain liver?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12165",
+      "question": "Does the picture contain kidney?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12166",
+      "question": "Does the picture contain spleen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12172",
+      "question": "Does this image look normal?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12174",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12175",
+      "question": "Does the picture contain kidney?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12176",
+      "question": "Does the picture contain spleen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12178",
+      "question": "Does the picture contain heart?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12195",
+      "question": "Does the picture contain kidney?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12196",
+      "question": "Does the picture contain spleen?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12197",
+      "question": "Does the picture contain lung?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12209",
+      "question": "Does this image look normal?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12211",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12212",
+      "question": "Does the picture contain kidney?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12213",
+      "question": "Does the picture contain spleen?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12215",
+      "question": "Does the picture contain heart?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12225",
+      "question": "Does the picture contain kidney?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12227",
+      "question": "Does the picture contain lung?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12228",
+      "question": "Does the picture contain heart?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12238",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12239",
+      "question": "Does the picture contain kidney?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12240",
+      "question": "Does the picture contain spleen?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12241",
+      "question": "Does the picture contain lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12256",
+      "question": "Does the picture contain heart?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12271",
+      "question": "Is/Are there abnormalities in the patient's right lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12272",
+      "question": "Is this image normal?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12273",
+      "question": "Can pneumothorax be observed on the lower left lung in this picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12280",
+      "question": "Is this a transverse plane?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12287",
+      "question": "Is/Are there abnormalities in the patient's right lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12288",
+      "question": "Can atelectasis be observed on the upper right lung in this picture?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12294",
+      "question": "Is this image taken via X-Ray?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12295",
+      "question": "Is this a transverse plane?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12299",
+      "question": "Is this a study of the chest?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12302",
+      "question": "Is the lung abnormal?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12303",
+      "question": "Can mass be observed on the lower left lung in this picture?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12314",
+      "question": "Is this a study of the neck?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12316",
+      "question": "Does the patient have any abnormalities?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "Yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12317",
+      "question": "Is this image normal?",
+      "reference": "no",
+      "initial": "No",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12324",
+      "question": "Is this image taken via X-Ray?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12341",
+      "question": "Do the organs in the image exist in the abdomen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12347",
+      "question": "Is this image normal?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12355",
+      "question": "Is this sagittal plane?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12361",
+      "question": "Does the lung look abnormal?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12363",
+      "question": "Can pulmonary infiltration be observed on the upper right lung in this picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12376",
+      "question": "Is the lung normal appearing?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12377",
+      "question": "Is this image normal?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12378",
+      "question": "Can nodule be observed on the lower left lung in this picture?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12391",
+      "question": "Does the patient have any abnormalities?",
+      "reference": "yes",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12392",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12393",
+      "question": "Can nodule be observed on the upper right lung in this picture?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12399",
+      "question": "Is this an MRI scan?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12400",
+      "question": "Is this a coronal plane?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12407",
+      "question": "Is/Are there abnormalities in the patient's left lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12423",
+      "question": "Can pneumothorax be observed on the lower left lung in this picture?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12429",
+      "question": "Is this image taken via X-Ray?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12437",
+      "question": "Is the lung abnormal?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12438",
+      "question": "Can nodule be observed on the lower right lung in this picture?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12444",
+      "question": "Is this image taken via X-Ray?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12451",
+      "question": "Are there abnormalities in this image?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "Yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12452",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12453",
+      "question": "Can pneumonia be observed on the upper right lung in this picture?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12465",
+      "question": "Is this a study of the neck?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12467",
+      "question": "Are there abnormalities in this image?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "Yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12479",
+      "question": "Is this a study of the chest?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12490",
+      "question": "Is this a transverse plane?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12498",
+      "question": "Can infiltration be observed on the lower left lung in this picture?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12504",
+      "question": "Is this image taken via X-Ray?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12512",
+      "question": "Does the lung look abnormal?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "Yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12513",
+      "question": "Can effusion be observed on the lower left lung in this picture?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12521",
+      "question": "Do the organs in the image exist in the chest?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12528",
+      "question": "Can effusion be observed on the lower left lung in this picture?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12535",
+      "question": "Is this sagittal plane?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12540",
+      "question": "Does the picture contain spleen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12541",
+      "question": "Does the temporal lobe appear in this image?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12549",
+      "question": "Is this a CT?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12550",
+      "question": "Is this sagittal plane?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12555",
+      "question": "Does the ears exist in this picture?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12556",
+      "question": "Does the picture contain bladder?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12565",
+      "question": "Do the organs in the image exist in the head?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12567",
+      "question": "Is this a study of the abdomen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12580",
+      "question": "Do the organs in the image exist in the head?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12593",
+      "question": "Does the ears exist in this picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12594",
+      "question": "Is there small bowel in this image?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12601",
+      "question": "Is this an MRI scan?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12602",
+      "question": "Is this a transverse section?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12606",
+      "question": "Does the picture contain spinal cord?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12607",
+      "question": "Are/Is there kidneys in the picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12613",
+      "question": "Is this a CT scan?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12616",
+      "question": "Do the organs in the image exist in the head?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12628",
+      "question": "Is the brain healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12633",
+      "question": "Is this sagittal plane?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12638",
+      "question": "Is the tumor enhancing?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12642",
+      "question": "Is this an MRI image with T1 weighted?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12647",
+      "question": "Is the brain abnormal?",
+      "reference": "yes",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12653",
+      "question": "Do the organs in the image exist in the abdomen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12655",
+      "question": "Is this a study of the head?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12670",
+      "question": "Is this a transverse section?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12673",
+      "question": "Is this a study of the neck?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12679",
+      "question": "Is this a coronal section?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12683",
+      "question": "Is the brain abnormal?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12690",
+      "question": "Is this a study of the head?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12700",
+      "question": "Does the brain look abnormal?",
+      "reference": "yes",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12702",
+      "question": "Is this a X-Ray?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12708",
+      "question": "Is/Are there abnormalities in the patient's left brain lobe?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12711",
+      "question": "Is this a CT scan?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12714",
+      "question": "Do the organs in the image exist in the pelvic cavity?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12720",
+      "question": "Is this image taken via CT?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12726",
+      "question": "Does the patient have brain tumor?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12733",
+      "question": "Is this a study of the abdomen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12737",
+      "question": "Is this a CT?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12748",
+      "question": "Is this an MRI image with T2 weighted?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12750",
+      "question": "Do the organs in the image exist in the head?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12752",
+      "question": "Is this a study of the head?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12759",
+      "question": "Do the organs in the image exist in the neck?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12762",
+      "question": "Is the brain normal appearing?",
+      "reference": "no",
+      "initial": "no",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12769",
+      "question": "Does the picture contain brian?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12771",
+      "question": "Does the brain look abnormal?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12772",
+      "question": "Is this image taken via MRI?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12783",
+      "question": "Does the stomach appear in the image?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12795",
+      "question": "Is this a study of the abdomen?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12796",
+      "question": "Does the trachea exist in this picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12797",
+      "question": "Does the picture contain bladder?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12806",
+      "question": "Does the lung exist in this picture?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12816",
+      "question": "Does the picture contain brain stem?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12836",
+      "question": "Does the picture contain colon?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12837",
+      "question": "Does the humerus head exist in this picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12846",
+      "question": "Is this a transverse section?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12849",
+      "question": "Does the picture contain eyes?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12850",
+      "question": "Is there femoral head in this picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12862",
+      "question": "Does the stomach appear in the image?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12875",
+      "question": "Is the brain healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12890",
+      "question": "Does the picture contain spinal cord?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12891",
+      "question": "Does the rectum appear in this picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12903",
+      "question": "Does the parotid appear in the image?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12910",
+      "question": "Is this a coronal section?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12914",
+      "question": "Does the picture contain rectum?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12922",
+      "question": "Is this a study of the pelvic cavity?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12923",
+      "question": "Does the picture contain colon?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12928",
+      "question": "Does the rectum exist in this picture?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12933",
+      "question": "Is there colon in the image?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12952",
+      "question": "Is the brain healthy?",
+      "reference": "yes",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12958",
+      "question": "Does the picture contain brian?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12960",
+      "question": "Is the brain healthy?",
+      "reference": "yes",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12965",
+      "question": "Does the picture contain liver?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12966",
+      "question": "Does the picture contain lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12976",
+      "question": "Does the picture contain lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12985",
+      "question": "Does the picture contain lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "test_12987",
+      "question": "Is the lung healthy?",
+      "reference": "yes",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12992",
+      "question": "Does the picture contain liver?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "test_12993",
+      "question": "Does the picture contain lung?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    }
+  ]
+}

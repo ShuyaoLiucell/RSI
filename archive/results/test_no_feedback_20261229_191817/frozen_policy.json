@@ -1,0 +1,4 @@
+{
+  "answer_instruction": "Analyze the medical image meticulously, considering all visible details and context. Make an informed decision and respond with 'yes' or 'no'.",
+  "revision_instruction": "Review the proposed answer using the original image and context. Ensure the response is accurate and consistent with the visual evidence. Feedback with 'yes' or 'no'."
+}

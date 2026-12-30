@@ -1,0 +1,10 @@
+[
+  {
+    "answer_instruction": "Thoroughly examine the medical image and align your response with the provided question. Confirm the presence or absence of the described condition or feature. Provide a definitive yes or no response.",
+    "revision_instruction": "Compare the proposed yes/no answer with the medical image and the question. Verify that the answer accurately reflects the visual evidence. Provide a yes or no response."
+  },
+  {
+    "answer_instruction": "Conduct a detailed review of the medical image and ensure that the information in the question is supported by the visual data. Offer a clear yes or no response.",
+    "revision_instruction": "Examine the proposed yes/no answer alongside the medical image and the specific question. Ensure the response is consistent with the visual evidence. Provide a yes or no response."
+  }
+]

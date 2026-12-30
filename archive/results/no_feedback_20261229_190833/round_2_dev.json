@@ -1,0 +1,264 @@
+{
+  "complete": true,
+  "n": 32,
+  "accuracy": 0.875,
+  "invalid": 0,
+  "records": [
+    {
+      "id": "dev_1348",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_1749",
+      "question": "Does the picture contain lung?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_1787",
+      "question": "Does the picture contain spleen?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_1976",
+      "question": "Is the lung normal appearing?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_2013",
+      "question": "Is this a X-Ray?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_2182",
+      "question": "Does the kidneys look abnormal?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_226",
+      "question": "Are there abnormalities in this image?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_2295",
+      "question": "Is this a study of the neck?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_2415",
+      "question": "Can mass be observed on the lower right lung in this picture?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_2443",
+      "question": "Is/Are there abnormalities in the patient's right lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_2562",
+      "question": "Can cardiomegaly be observed on the left lung in this picture?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_2590",
+      "question": "Is the liver healthy?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_2675",
+      "question": "Does the patient have any abnormalities?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_2702",
+      "question": "Does the lung look abnormal?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_2828",
+      "question": "Is/Are there abnormalities in the patient's left lung?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_3180",
+      "question": "Is this image taken via X-Ray?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_3334",
+      "question": "Is this a study of the pelvic cavity?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_3400",
+      "question": "Is this an MRI image with T1 weighted?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_3758",
+      "question": "Is this a study of the neck?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_3823",
+      "question": "Is this image taken via X-Ray?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_3993",
+      "question": "Does the picture contain brian?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_409",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_4128",
+      "question": "Does the larynx appear in the image?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_4185",
+      "question": "Does the ears exist in this picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_434",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_4355",
+      "question": "Is this a coronal plane?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_4361",
+      "question": "Is this a study of the abdomen?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_444",
+      "question": "Does this image look abnormal?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_479",
+      "question": "Does this image look abnormal?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_518",
+      "question": "Does this image look abnormal?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_535",
+      "question": "Does this image look abnormal?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_821",
+      "question": "Does this image look normal?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    }
+  ]
+}

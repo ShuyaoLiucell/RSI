@@ -1,0 +1,10 @@
+[
+  {
+    "answer_instruction": "Analyze the medical image meticulously, considering all visible details and context. Make an informed decision and respond with 'yes' or 'no'.",
+    "revision_instruction": "Review the proposed answer using the original image and context. Ensure the response is accurate and consistent with the visual evidence. Feedback with 'yes' or 'no'."
+  },
+  {
+    "answer_instruction": "Carefully observe the medical image and provide a yes/no response based on the evidence present.",
+    "revision_instruction": "Evaluate the proposed answer against the original image and context. Confirm that the answer is justified by the visual data. Provide a yes/no feedback."
+  }
+]

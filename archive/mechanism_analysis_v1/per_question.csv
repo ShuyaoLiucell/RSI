@@ -1,0 +1,601 @@
+﻿method,id,image_id,content_type,question,reference,first_prediction,final_prediction,first_correct,final_correct,revision_effect,initial_raw,final_raw
+fixed,test_11938,102,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+fixed,test_11939,102,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_11940,102,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+fixed,test_11942,102,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+fixed,test_11949,103,Organ,Does the picture contain liver?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_11950,103,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_11959,105,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+fixed,test_11963,105,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,no,no
+fixed,test_11975,13,Abnormality,Is there any abnormality in the spleen?,no,no,no,1,1,both_correct,no,no
+fixed,test_11976,13,Abnormality,Does the liver look normal?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_11982,130,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+fixed,test_11989,135,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+fixed,test_12003,147,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+fixed,test_12007,147,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+fixed,test_12011,148,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12025,159,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,No,no
+fixed,test_12029,159,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+fixed,test_12036,160,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+fixed,test_12037,160,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+fixed,test_12045,169,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+fixed,test_12063,18,Abnormality,Does the liver look normal ?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12064,18,Abnormality,Does the kidney look abnormal?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12065,18,Abnormality,Do the spleen look abnormal?,no,no,no,1,1,both_correct,no,no
+fixed,test_12068,185,Abnormality,Does this image look abnormal?,yes,yes,yes,1,1,both_correct,Yes,Yes
+fixed,test_12073,185,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+fixed,test_12078,208,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12079,208,Organ,Does the picture contain kidney?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12080,208,Organ,Does the picture contain spleen?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12082,208,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+fixed,test_12085,208,Abnormality,Is the liver healthy?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12092,219,Abnormality,Does this image look normal?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12096,219,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+fixed,test_12097,219,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+fixed,test_12099,219,Organ,Does the picture contain heart?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12101,219,Abnormality,Is the liver healthy?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12109,224,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12110,224,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+fixed,test_12111,224,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12124,234,Organ,Does the picture contain kidney?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12125,234,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12132,234,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+fixed,test_12133,234,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+fixed,test_12134,234,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+fixed,test_12141,235,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12143,235,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12147,235,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+fixed,test_12148,235,Organ,Does the picture contain lung?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12149,235,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+fixed,test_12158,24,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12159,24,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+fixed,test_12164,25,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+fixed,test_12165,25,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+fixed,test_12166,25,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+fixed,test_12172,250,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+fixed,test_12174,250,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12175,250,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+fixed,test_12176,250,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+fixed,test_12178,250,Organ,Does the picture contain heart?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12195,252,Organ,Does the picture contain kidney?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12196,252,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12197,252,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+fixed,test_12209,253,Abnormality,Does this image look normal?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12211,253,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12212,253,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+fixed,test_12213,253,Organ,Does the picture contain spleen?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12215,253,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+fixed,test_12225,264,Organ,Does the picture contain kidney?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12227,264,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+fixed,test_12228,264,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+fixed,test_12238,269,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12239,269,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+fixed,test_12240,269,Organ,Does the picture contain spleen?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12241,269,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12256,274,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+fixed,test_12271,299,Abnormality,Is/Are there abnormalities in the patient's right lung?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12272,299,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,no
+fixed,test_12273,299,Abnormality,Can pneumothorax be observed on the lower left lung in this picture?,no,no,no,1,1,both_correct,no,no
+fixed,test_12280,304,Plane,Is this a transverse plane?,no,no,no,1,1,both_correct,no,no
+fixed,test_12287,304,Abnormality,Is/Are there abnormalities in the patient's right lung?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12288,304,Abnormality,Can atelectasis be observed on the upper right lung in this picture?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12294,311,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12295,311,Plane,Is this a transverse plane?,no,no,no,1,1,both_correct,no,no
+fixed,test_12299,311,Organ,Is this a study of the chest?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12302,311,Abnormality,Is the lung abnormal?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12303,311,Abnormality,Can mass be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12314,312,Organ,Is this a study of the neck?,no,no,no,1,1,both_correct,no,no
+fixed,test_12316,312,Abnormality,Does the patient have any abnormalities?,yes,yes,yes,1,1,both_correct,Yes,Yes
+fixed,test_12317,312,Abnormality,Is this image normal?,no,no,yes,1,0,damage,No,yes
+fixed,test_12324,314,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12341,320,Position,Do the organs in the image exist in the abdomen?,no,no,no,1,1,both_correct,no,no
+fixed,test_12347,320,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,no
+fixed,test_12355,329,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+fixed,test_12361,329,Abnormality,Does the lung look abnormal?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12363,329,Abnormality,Can pulmonary infiltration be observed on the upper right lung in this picture?,no,no,no,1,1,both_correct,no,no
+fixed,test_12376,338,Abnormality,Is the lung normal appearing?,no,no,no,1,1,both_correct,No,no
+fixed,test_12377,338,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,no
+fixed,test_12378,338,Abnormality,Can nodule be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12391,344,Abnormality,Does the patient have any abnormalities?,yes,no,no,0,0,both_wrong,No,No
+fixed,test_12392,344,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+fixed,test_12393,344,Abnormality,Can nodule be observed on the upper right lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12399,350,Modality,Is this an MRI scan?,no,no,no,1,1,both_correct,no,no
+fixed,test_12400,350,Plane,Is this a coronal plane?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12407,350,Abnormality,Is/Are there abnormalities in the patient's left lung?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12423,357,Abnormality,Can pneumothorax be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12429,361,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12437,361,Abnormality,Is the lung abnormal?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12438,361,Abnormality,Can nodule be observed on the lower right lung in this picture?,no,yes,no,0,1,repair,yes,no
+fixed,test_12444,367,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12451,367,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+fixed,test_12452,367,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+fixed,test_12453,367,Abnormality,Can pneumonia be observed on the upper right lung in this picture?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12465,374,Organ,Is this a study of the neck?,no,no,no,1,1,both_correct,no,no
+fixed,test_12467,374,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+fixed,test_12479,375,Organ,Is this a study of the chest?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12490,378,Plane,Is this a transverse plane?,no,no,no,1,1,both_correct,no,no
+fixed,test_12498,378,Abnormality,Can infiltration be observed on the lower left lung in this picture?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12504,385,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12512,385,Abnormality,Does the lung look abnormal?,yes,yes,yes,1,1,both_correct,Yes,Yes
+fixed,test_12513,385,Abnormality,Can effusion be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12521,386,Position,Do the organs in the image exist in the chest?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12528,386,Abnormality,Can effusion be observed on the lower left lung in this picture?,yes,yes,no,1,0,damage,yes,no
+fixed,test_12535,401,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+fixed,test_12540,401,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+fixed,test_12541,401,Organ,Does the temporal lobe appear in this image?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12549,405,Modality,Is this a CT?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12550,405,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+fixed,test_12555,405,Organ,Does the ears exist in this picture?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12556,405,Organ,Does the picture contain bladder?,no,no,no,1,1,both_correct,no,no
+fixed,test_12565,407,Position,Do the organs in the image exist in the head?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12567,407,Organ,Is this a study of the abdomen?,no,no,no,1,1,both_correct,no,no
+fixed,test_12580,427,Position,Do the organs in the image exist in the head?,no,no,no,1,1,both_correct,no,no
+fixed,test_12593,428,Organ,Does the ears exist in this picture?,no,no,no,1,1,both_correct,no,no
+fixed,test_12594,428,Organ,Is there small bowel in this image?,no,no,no,1,1,both_correct,no,no
+fixed,test_12601,429,Modality,Is this an MRI scan?,no,no,no,1,1,both_correct,no,no
+fixed,test_12602,429,Plane,Is this a transverse section?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12606,429,Organ,Does the picture contain spinal cord?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12607,429,Organ,Are/Is there kidneys in the picture?,no,no,no,1,1,both_correct,no,no
+fixed,test_12613,436,Modality,Is this a CT scan?,no,no,no,1,1,both_correct,no,no
+fixed,test_12616,436,Position,Do the organs in the image exist in the head?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12628,442,Abnormality,Is the brain healthy?,no,no,no,1,1,both_correct,No,no
+fixed,test_12633,447,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+fixed,test_12638,447,Color,Is the tumor enhancing?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12642,468,Modality,Is this an MRI image with T1 weighted?,no,no,no,1,1,both_correct,no,no
+fixed,test_12647,468,Abnormality,Is the brain abnormal?,yes,no,no,0,0,both_wrong,No,no
+fixed,test_12653,469,Position,Do the organs in the image exist in the abdomen?,no,no,no,1,1,both_correct,no,no
+fixed,test_12655,469,Organ,Is this a study of the head?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12670,473,Plane,Is this a transverse section?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12673,473,Organ,Is this a study of the neck?,no,no,no,1,1,both_correct,no,no
+fixed,test_12679,474,Plane,Is this a coronal section?,no,no,no,1,1,both_correct,no,no
+fixed,test_12683,474,Abnormality,Is the brain abnormal?,yes,yes,yes,1,1,both_correct,Yes,yes
+fixed,test_12690,483,Organ,Is this a study of the head?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12700,49,Abnormality,Does the brain look abnormal?,yes,no,no,0,0,both_wrong,No,No
+fixed,test_12702,495,Modality,Is this a X-Ray?,no,no,no,1,1,both_correct,no,no
+fixed,test_12708,495,Abnormality,Is/Are there abnormalities in the patient's left brain lobe?,no,no,no,1,1,both_correct,no,no
+fixed,test_12711,498,Modality,Is this a CT scan?,no,no,no,1,1,both_correct,no,no
+fixed,test_12714,498,Position,Do the organs in the image exist in the pelvic cavity?,no,no,no,1,1,both_correct,no,no
+fixed,test_12720,506,Modality,Is this image taken via CT?,no,no,no,1,1,both_correct,no,no
+fixed,test_12726,506,Abnormality,Does the patient have brain tumor?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12733,508,Organ,Is this a study of the abdomen?,no,no,no,1,1,both_correct,no,no
+fixed,test_12737,513,Modality,Is this a CT?,no,no,no,1,1,both_correct,no,no
+fixed,test_12748,525,Modality,Is this an MRI image with T2 weighted?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12750,525,Position,Do the organs in the image exist in the head?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12752,525,Organ,Is this a study of the head?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12759,529,Position,Do the organs in the image exist in the neck?,no,no,no,1,1,both_correct,no,no
+fixed,test_12762,529,Abnormality,Is the brain normal appearing?,no,no,yes,1,0,damage,no,yes
+fixed,test_12769,53,Organ,Does the picture contain brian?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12771,53,Abnormality,Does the brain look abnormal?,no,no,no,1,1,both_correct,no,no
+fixed,test_12772,532,Modality,Is this image taken via MRI?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12783,538,Organ,Does the stomach appear in the image?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12795,543,Organ,Is this a study of the abdomen?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12796,543,Organ,Does the trachea exist in this picture?,no,no,no,1,1,both_correct,no,no
+fixed,test_12797,543,Organ,Does the picture contain bladder?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12806,548,Organ,Does the lung exist in this picture?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12816,554,Organ,Does the picture contain brain stem?,no,no,no,1,1,both_correct,no,no
+fixed,test_12836,561,Organ,Does the picture contain colon?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12837,561,Organ,Does the humerus head exist in this picture?,no,no,no,1,1,both_correct,no,no
+fixed,test_12846,573,Plane,Is this a transverse section?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12849,573,Organ,Does the picture contain eyes?,no,no,no,1,1,both_correct,no,no
+fixed,test_12850,573,Organ,Is there femoral head in this picture?,no,no,no,1,1,both_correct,no,no
+fixed,test_12862,578,Organ,Does the stomach appear in the image?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12875,58,Abnormality,Is the brain healthy?,no,no,no,1,1,both_correct,No,no
+fixed,test_12890,586,Organ,Does the picture contain spinal cord?,yes,no,no,0,0,both_wrong,no,no
+fixed,test_12891,586,Organ,Does the rectum appear in this picture?,no,no,no,1,1,both_correct,no,no
+fixed,test_12903,604,Organ,Does the parotid appear in the image?,no,no,no,1,1,both_correct,no,no
+fixed,test_12910,605,Plane,Is this a coronal section?,no,no,no,1,1,both_correct,no,no
+fixed,test_12914,605,Organ,Does the picture contain rectum?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12922,622,Organ,Is this a study of the pelvic cavity?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12923,622,Organ,Does the picture contain colon?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12928,628,Organ,Does the rectum exist in this picture?,no,yes,yes,0,0,both_wrong,yes,yes
+fixed,test_12933,629,Organ,Is there colon in the image?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12952,71,Abnormality,Is the brain healthy?,yes,no,no,0,0,both_wrong,No,no
+fixed,test_12958,77,Organ,Does the picture contain brian?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12960,77,Abnormality,Is the brain healthy?,yes,no,no,0,0,both_wrong,No,no
+fixed,test_12965,82,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+fixed,test_12966,82,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12976,85,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12985,90,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+fixed,test_12987,90,Abnormality,Is the lung healthy?,yes,no,no,0,0,both_wrong,No,No
+fixed,test_12992,93,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+fixed,test_12993,93,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+feedback,test_11938,102,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+feedback,test_11939,102,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_11940,102,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+feedback,test_11942,102,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_11949,103,Organ,Does the picture contain liver?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_11950,103,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_11959,105,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+feedback,test_11963,105,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_11975,13,Abnormality,Is there any abnormality in the spleen?,no,no,no,1,1,both_correct,no,no
+feedback,test_11976,13,Abnormality,Does the liver look normal?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_11982,130,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,yes
+feedback,test_11989,135,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,yes
+feedback,test_12003,147,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,yes
+feedback,test_12007,147,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_12011,148,Abnormality,Are there abnormalities in this image?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12025,159,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,No,No
+feedback,test_12029,159,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_12036,160,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+feedback,test_12037,160,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_12045,169,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_12063,18,Abnormality,Does the liver look normal ?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12064,18,Abnormality,Does the kidney look abnormal?,no,no,no,1,1,both_correct,no,no
+feedback,test_12065,18,Abnormality,Do the spleen look abnormal?,no,no,no,1,1,both_correct,no,no
+feedback,test_12068,185,Abnormality,Does this image look abnormal?,yes,yes,yes,1,1,both_correct,Yes,yes
+feedback,test_12073,185,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,yes
+feedback,test_12078,208,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12079,208,Organ,Does the picture contain kidney?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12080,208,Organ,Does the picture contain spleen?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_12082,208,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+feedback,test_12085,208,Abnormality,Is the liver healthy?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12092,219,Abnormality,Does this image look normal?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12096,219,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+feedback,test_12097,219,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+feedback,test_12099,219,Organ,Does the picture contain heart?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12101,219,Abnormality,Is the liver healthy?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12109,224,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12110,224,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+feedback,test_12111,224,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12124,234,Organ,Does the picture contain kidney?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_12125,234,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12132,234,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+feedback,test_12133,234,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+feedback,test_12134,234,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+feedback,test_12141,235,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12143,235,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12147,235,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+feedback,test_12148,235,Organ,Does the picture contain lung?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12149,235,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+feedback,test_12158,24,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12159,24,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+feedback,test_12164,25,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+feedback,test_12165,25,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+feedback,test_12166,25,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+feedback,test_12172,250,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+feedback,test_12174,250,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12175,250,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+feedback,test_12176,250,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+feedback,test_12178,250,Organ,Does the picture contain heart?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12195,252,Organ,Does the picture contain kidney?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12196,252,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12197,252,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+feedback,test_12209,253,Abnormality,Does this image look normal?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12211,253,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12212,253,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+feedback,test_12213,253,Organ,Does the picture contain spleen?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_12215,253,Organ,Does the picture contain heart?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_12225,264,Organ,Does the picture contain kidney?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12227,264,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+feedback,test_12228,264,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+feedback,test_12238,269,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12239,269,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+feedback,test_12240,269,Organ,Does the picture contain spleen?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12241,269,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12256,274,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+feedback,test_12271,299,Abnormality,Is/Are there abnormalities in the patient's right lung?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12272,299,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,No
+feedback,test_12273,299,Abnormality,Can pneumothorax be observed on the lower left lung in this picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12280,304,Plane,Is this a transverse plane?,no,no,no,1,1,both_correct,No,No
+feedback,test_12287,304,Abnormality,Is/Are there abnormalities in the patient's right lung?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12288,304,Abnormality,Can atelectasis be observed on the upper right lung in this picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12294,311,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12295,311,Plane,Is this a transverse plane?,no,no,no,1,1,both_correct,no,no
+feedback,test_12299,311,Organ,Is this a study of the chest?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12302,311,Abnormality,Is the lung abnormal?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12303,311,Abnormality,Can mass be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12314,312,Organ,Is this a study of the neck?,no,no,no,1,1,both_correct,no,no
+feedback,test_12316,312,Abnormality,Does the patient have any abnormalities?,yes,yes,yes,1,1,both_correct,Yes,yes
+feedback,test_12317,312,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,No
+feedback,test_12324,314,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12341,320,Position,Do the organs in the image exist in the abdomen?,no,no,no,1,1,both_correct,no,no
+feedback,test_12347,320,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,No
+feedback,test_12355,329,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+feedback,test_12361,329,Abnormality,Does the lung look abnormal?,yes,no,no,0,0,both_wrong,No,no
+feedback,test_12363,329,Abnormality,Can pulmonary infiltration be observed on the upper right lung in this picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12376,338,Abnormality,Is the lung normal appearing?,no,no,no,1,1,both_correct,No,no
+feedback,test_12377,338,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,no
+feedback,test_12378,338,Abnormality,Can nodule be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12391,344,Abnormality,Does the patient have any abnormalities?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12392,344,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_12393,344,Abnormality,Can nodule be observed on the upper right lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12399,350,Modality,Is this an MRI scan?,no,no,no,1,1,both_correct,no,no
+feedback,test_12400,350,Plane,Is this a coronal plane?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12407,350,Abnormality,Is/Are there abnormalities in the patient's left lung?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12423,357,Abnormality,Can pneumothorax be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12429,361,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12437,361,Abnormality,Is the lung abnormal?,yes,yes,yes,1,1,both_correct,Yes,yes
+feedback,test_12438,361,Abnormality,Can nodule be observed on the lower right lung in this picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12444,367,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12451,367,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,yes
+feedback,test_12452,367,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_12453,367,Abnormality,Can pneumonia be observed on the upper right lung in this picture?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_12465,374,Organ,Is this a study of the neck?,no,no,no,1,1,both_correct,no,no
+feedback,test_12467,374,Abnormality,Are there abnormalities in this image?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12479,375,Organ,Is this a study of the chest?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12490,378,Plane,Is this a transverse plane?,no,no,no,1,1,both_correct,no,no
+feedback,test_12498,378,Abnormality,Can infiltration be observed on the lower left lung in this picture?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12504,385,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12512,385,Abnormality,Does the lung look abnormal?,yes,yes,yes,1,1,both_correct,Yes,yes
+feedback,test_12513,385,Abnormality,Can effusion be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12521,386,Position,Do the organs in the image exist in the chest?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12528,386,Abnormality,Can effusion be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12535,401,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+feedback,test_12540,401,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+feedback,test_12541,401,Organ,Does the temporal lobe appear in this image?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12549,405,Modality,Is this a CT?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12550,405,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+feedback,test_12555,405,Organ,Does the ears exist in this picture?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12556,405,Organ,Does the picture contain bladder?,no,no,no,1,1,both_correct,no,no
+feedback,test_12565,407,Position,Do the organs in the image exist in the head?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12567,407,Organ,Is this a study of the abdomen?,no,no,no,1,1,both_correct,no,no
+feedback,test_12580,427,Position,Do the organs in the image exist in the head?,no,no,no,1,1,both_correct,no,no
+feedback,test_12593,428,Organ,Does the ears exist in this picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12594,428,Organ,Is there small bowel in this image?,no,no,no,1,1,both_correct,no,no
+feedback,test_12601,429,Modality,Is this an MRI scan?,no,no,no,1,1,both_correct,no,no
+feedback,test_12602,429,Plane,Is this a transverse section?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12606,429,Organ,Does the picture contain spinal cord?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12607,429,Organ,Are/Is there kidneys in the picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12613,436,Modality,Is this a CT scan?,no,no,no,1,1,both_correct,no,no
+feedback,test_12616,436,Position,Do the organs in the image exist in the head?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12628,442,Abnormality,Is the brain healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_12633,447,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+feedback,test_12638,447,Color,Is the tumor enhancing?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12642,468,Modality,Is this an MRI image with T1 weighted?,no,no,no,1,1,both_correct,no,no
+feedback,test_12647,468,Abnormality,Is the brain abnormal?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12653,469,Position,Do the organs in the image exist in the abdomen?,no,no,no,1,1,both_correct,no,no
+feedback,test_12655,469,Organ,Is this a study of the head?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12670,473,Plane,Is this a transverse section?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12673,473,Organ,Is this a study of the neck?,no,no,no,1,1,both_correct,no,no
+feedback,test_12679,474,Plane,Is this a coronal section?,no,no,no,1,1,both_correct,no,no
+feedback,test_12683,474,Abnormality,Is the brain abnormal?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12690,483,Organ,Is this a study of the head?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12700,49,Abnormality,Does the brain look abnormal?,yes,no,no,0,0,both_wrong,No,no
+feedback,test_12702,495,Modality,Is this a X-Ray?,no,no,no,1,1,both_correct,no,no
+feedback,test_12708,495,Abnormality,Is/Are there abnormalities in the patient's left brain lobe?,no,no,no,1,1,both_correct,No,no
+feedback,test_12711,498,Modality,Is this a CT scan?,no,no,no,1,1,both_correct,no,no
+feedback,test_12714,498,Position,Do the organs in the image exist in the pelvic cavity?,no,no,no,1,1,both_correct,no,no
+feedback,test_12720,506,Modality,Is this image taken via CT?,no,no,no,1,1,both_correct,no,no
+feedback,test_12726,506,Abnormality,Does the patient have brain tumor?,yes,yes,yes,1,1,both_correct,Yes,Yes
+feedback,test_12733,508,Organ,Is this a study of the abdomen?,no,no,no,1,1,both_correct,no,no
+feedback,test_12737,513,Modality,Is this a CT?,no,no,no,1,1,both_correct,no,no
+feedback,test_12748,525,Modality,Is this an MRI image with T2 weighted?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12750,525,Position,Do the organs in the image exist in the head?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12752,525,Organ,Is this a study of the head?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12759,529,Position,Do the organs in the image exist in the neck?,no,no,no,1,1,both_correct,no,no
+feedback,test_12762,529,Abnormality,Is the brain normal appearing?,no,no,no,1,1,both_correct,No,no
+feedback,test_12769,53,Organ,Does the picture contain brian?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12771,53,Abnormality,Does the brain look abnormal?,no,no,no,1,1,both_correct,No,no
+feedback,test_12772,532,Modality,Is this image taken via MRI?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12783,538,Organ,Does the stomach appear in the image?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_12795,543,Organ,Is this a study of the abdomen?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12796,543,Organ,Does the trachea exist in this picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12797,543,Organ,Does the picture contain bladder?,no,no,no,1,1,both_correct,no,no
+feedback,test_12806,548,Organ,Does the lung exist in this picture?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12816,554,Organ,Does the picture contain brain stem?,no,no,no,1,1,both_correct,no,no
+feedback,test_12836,561,Organ,Does the picture contain colon?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_12837,561,Organ,Does the humerus head exist in this picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12846,573,Plane,Is this a transverse section?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12849,573,Organ,Does the picture contain eyes?,no,no,no,1,1,both_correct,no,no
+feedback,test_12850,573,Organ,Is there femoral head in this picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12862,578,Organ,Does the stomach appear in the image?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_12875,58,Abnormality,Is the brain healthy?,no,no,no,1,1,both_correct,No,No
+feedback,test_12890,586,Organ,Does the picture contain spinal cord?,yes,no,no,0,0,both_wrong,no,no
+feedback,test_12891,586,Organ,Does the rectum appear in this picture?,no,no,no,1,1,both_correct,no,no
+feedback,test_12903,604,Organ,Does the parotid appear in the image?,no,no,no,1,1,both_correct,no,no
+feedback,test_12910,605,Plane,Is this a coronal section?,no,no,no,1,1,both_correct,no,no
+feedback,test_12914,605,Organ,Does the picture contain rectum?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12922,622,Organ,Is this a study of the pelvic cavity?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12923,622,Organ,Does the picture contain colon?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12928,628,Organ,Does the rectum exist in this picture?,no,yes,yes,0,0,both_wrong,yes,yes
+feedback,test_12933,629,Organ,Is there colon in the image?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12952,71,Abnormality,Is the brain healthy?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12958,77,Organ,Does the picture contain brian?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12960,77,Abnormality,Is the brain healthy?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12965,82,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+feedback,test_12966,82,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12976,85,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12985,90,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+feedback,test_12987,90,Abnormality,Is the lung healthy?,yes,no,no,0,0,both_wrong,No,No
+feedback,test_12992,93,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+feedback,test_12993,93,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_11938,102,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_11939,102,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_11940,102,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_11942,102,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_11949,103,Organ,Does the picture contain liver?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_11950,103,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_11959,105,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_11963,105,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_11975,13,Abnormality,Is there any abnormality in the spleen?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_11976,13,Abnormality,Does the liver look normal?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_11982,130,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_11989,135,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12003,147,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12007,147,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12011,148,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12025,159,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12029,159,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12036,160,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12037,160,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12045,169,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12063,18,Abnormality,Does the liver look normal ?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12064,18,Abnormality,Does the kidney look abnormal?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12065,18,Abnormality,Do the spleen look abnormal?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12068,185,Abnormality,Does this image look abnormal?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12073,185,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12078,208,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12079,208,Organ,Does the picture contain kidney?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12080,208,Organ,Does the picture contain spleen?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12082,208,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12085,208,Abnormality,Is the liver healthy?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12092,219,Abnormality,Does this image look normal?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12096,219,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12097,219,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12099,219,Organ,Does the picture contain heart?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12101,219,Abnormality,Is the liver healthy?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12109,224,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12110,224,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12111,224,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12124,234,Organ,Does the picture contain kidney?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12125,234,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12132,234,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12133,234,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12134,234,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12141,235,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12143,235,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12147,235,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12148,235,Organ,Does the picture contain lung?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12149,235,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12158,24,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12159,24,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12164,25,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12165,25,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12166,25,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12172,250,Abnormality,Does this image look normal?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12174,250,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12175,250,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12176,250,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12178,250,Organ,Does the picture contain heart?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12195,252,Organ,Does the picture contain kidney?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12196,252,Organ,Does the picture contain spleen?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12197,252,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12209,253,Abnormality,Does this image look normal?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12211,253,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12212,253,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12213,253,Organ,Does the picture contain spleen?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12215,253,Organ,Does the picture contain heart?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12225,264,Organ,Does the picture contain kidney?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12227,264,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12228,264,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12238,269,Organ,Does the picture contain liver?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12239,269,Organ,Does the picture contain kidney?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12240,269,Organ,Does the picture contain spleen?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12241,269,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12256,274,Organ,Does the picture contain heart?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12271,299,Abnormality,Is/Are there abnormalities in the patient's right lung?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12272,299,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12273,299,Abnormality,Can pneumothorax be observed on the lower left lung in this picture?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12280,304,Plane,Is this a transverse plane?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12287,304,Abnormality,Is/Are there abnormalities in the patient's right lung?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12288,304,Abnormality,Can atelectasis be observed on the upper right lung in this picture?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12294,311,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12295,311,Plane,Is this a transverse plane?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12299,311,Organ,Is this a study of the chest?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12302,311,Abnormality,Is the lung abnormal?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12303,311,Abnormality,Can mass be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12314,312,Organ,Is this a study of the neck?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12316,312,Abnormality,Does the patient have any abnormalities?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12317,312,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12324,314,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12341,320,Position,Do the organs in the image exist in the abdomen?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12347,320,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12355,329,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12361,329,Abnormality,Does the lung look abnormal?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12363,329,Abnormality,Can pulmonary infiltration be observed on the upper right lung in this picture?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12376,338,Abnormality,Is the lung normal appearing?,no,no,no,1,1,both_correct,No,no
+no_feedback,test_12377,338,Abnormality,Is this image normal?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12378,338,Abnormality,Can nodule be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12391,344,Abnormality,Does the patient have any abnormalities?,yes,no,no,0,0,both_wrong,No,No
+no_feedback,test_12392,344,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12393,344,Abnormality,Can nodule be observed on the upper right lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12399,350,Modality,Is this an MRI scan?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12400,350,Plane,Is this a coronal plane?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12407,350,Abnormality,Is/Are there abnormalities in the patient's left lung?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12423,357,Abnormality,Can pneumothorax be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12429,361,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12437,361,Abnormality,Is the lung abnormal?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12438,361,Abnormality,Can nodule be observed on the lower right lung in this picture?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12444,367,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12451,367,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12452,367,Abnormality,Is the lung healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12453,367,Abnormality,Can pneumonia be observed on the upper right lung in this picture?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12465,374,Organ,Is this a study of the neck?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12467,374,Abnormality,Are there abnormalities in this image?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12479,375,Organ,Is this a study of the chest?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12490,378,Plane,Is this a transverse plane?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12498,378,Abnormality,Can infiltration be observed on the lower left lung in this picture?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12504,385,Modality,Is this image taken via X-Ray?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12512,385,Abnormality,Does the lung look abnormal?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12513,385,Abnormality,Can effusion be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12521,386,Position,Do the organs in the image exist in the chest?,yes,yes,yes,1,1,both_correct,Yes,Yes
+no_feedback,test_12528,386,Abnormality,Can effusion be observed on the lower left lung in this picture?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12535,401,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12540,401,Organ,Does the picture contain spleen?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12541,401,Organ,Does the temporal lobe appear in this image?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12549,405,Modality,Is this a CT?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12550,405,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12555,405,Organ,Does the ears exist in this picture?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12556,405,Organ,Does the picture contain bladder?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12565,407,Position,Do the organs in the image exist in the head?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12567,407,Organ,Is this a study of the abdomen?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12580,427,Position,Do the organs in the image exist in the head?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12593,428,Organ,Does the ears exist in this picture?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12594,428,Organ,Is there small bowel in this image?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12601,429,Modality,Is this an MRI scan?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12602,429,Plane,Is this a transverse section?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12606,429,Organ,Does the picture contain spinal cord?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12607,429,Organ,Are/Is there kidneys in the picture?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12613,436,Modality,Is this a CT scan?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12616,436,Position,Do the organs in the image exist in the head?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12628,442,Abnormality,Is the brain healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12633,447,Plane,Is this sagittal plane?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12638,447,Color,Is the tumor enhancing?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12642,468,Modality,Is this an MRI image with T1 weighted?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12647,468,Abnormality,Is the brain abnormal?,yes,no,no,0,0,both_wrong,No,No
+no_feedback,test_12653,469,Position,Do the organs in the image exist in the abdomen?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12655,469,Organ,Is this a study of the head?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12670,473,Plane,Is this a transverse section?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12673,473,Organ,Is this a study of the neck?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12679,474,Plane,Is this a coronal section?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12683,474,Abnormality,Is the brain abnormal?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12690,483,Organ,Is this a study of the head?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12700,49,Abnormality,Does the brain look abnormal?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12702,495,Modality,Is this a X-Ray?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12708,495,Abnormality,Is/Are there abnormalities in the patient's left brain lobe?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12711,498,Modality,Is this a CT scan?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12714,498,Position,Do the organs in the image exist in the pelvic cavity?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12720,506,Modality,Is this image taken via CT?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12726,506,Abnormality,Does the patient have brain tumor?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12733,508,Organ,Is this a study of the abdomen?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12737,513,Modality,Is this a CT?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12748,525,Modality,Is this an MRI image with T2 weighted?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12750,525,Position,Do the organs in the image exist in the head?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12752,525,Organ,Is this a study of the head?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12759,529,Position,Do the organs in the image exist in the neck?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12762,529,Abnormality,Is the brain normal appearing?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12769,53,Organ,Does the picture contain brian?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12771,53,Abnormality,Does the brain look abnormal?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12772,532,Modality,Is this image taken via MRI?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12783,538,Organ,Does the stomach appear in the image?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12795,543,Organ,Is this a study of the abdomen?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12796,543,Organ,Does the trachea exist in this picture?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12797,543,Organ,Does the picture contain bladder?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12806,548,Organ,Does the lung exist in this picture?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12816,554,Organ,Does the picture contain brain stem?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12836,561,Organ,Does the picture contain colon?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12837,561,Organ,Does the humerus head exist in this picture?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12846,573,Plane,Is this a transverse section?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12849,573,Organ,Does the picture contain eyes?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12850,573,Organ,Is there femoral head in this picture?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12862,578,Organ,Does the stomach appear in the image?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12875,58,Abnormality,Is the brain healthy?,no,no,no,1,1,both_correct,No,No
+no_feedback,test_12890,586,Organ,Does the picture contain spinal cord?,yes,no,no,0,0,both_wrong,no,no
+no_feedback,test_12891,586,Organ,Does the rectum appear in this picture?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12903,604,Organ,Does the parotid appear in the image?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12910,605,Plane,Is this a coronal section?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12914,605,Organ,Does the picture contain rectum?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12922,622,Organ,Is this a study of the pelvic cavity?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12923,622,Organ,Does the picture contain colon?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12928,628,Organ,Does the rectum exist in this picture?,no,yes,yes,0,0,both_wrong,yes,yes
+no_feedback,test_12933,629,Organ,Is there colon in the image?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12952,71,Abnormality,Is the brain healthy?,yes,no,no,0,0,both_wrong,No,No
+no_feedback,test_12958,77,Organ,Does the picture contain brian?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12960,77,Abnormality,Is the brain healthy?,yes,no,no,0,0,both_wrong,No,No
+no_feedback,test_12965,82,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12966,82,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12976,85,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12985,90,Organ,Does the picture contain lung?,yes,yes,yes,1,1,both_correct,yes,yes
+no_feedback,test_12987,90,Abnormality,Is the lung healthy?,yes,no,no,0,0,both_wrong,No,No
+no_feedback,test_12992,93,Organ,Does the picture contain liver?,no,no,no,1,1,both_correct,no,no
+no_feedback,test_12993,93,Organ,Does the picture contain lung?,no,no,no,1,1,both_correct,no,no

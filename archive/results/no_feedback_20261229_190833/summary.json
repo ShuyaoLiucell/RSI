@@ -1,0 +1,9 @@
+{
+  "initial_val_accuracy": 0.625,
+  "final_val_accuracy": 0.71875,
+  "gain": 0.09375,
+  "calls": 474,
+  "loop_seconds": 110.57015020400286,
+  "test_evaluated": false,
+  "peak_allocated_gb": 16.102732181549072
+}

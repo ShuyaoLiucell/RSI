@@ -1,0 +1,22 @@
+[
+  {
+    "round": 1,
+    "previous_score": 0.625,
+    "candidate_scores": [
+      0.6875,
+      0.71875
+    ],
+    "accepted": true,
+    "selected_score": 0.71875
+  },
+  {
+    "round": 2,
+    "previous_score": 0.71875,
+    "candidate_scores": [
+      0.6875,
+      0.71875
+    ],
+    "accepted": false,
+    "selected_score": 0.71875
+  }
+]
