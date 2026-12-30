@@ -1,0 +1,8 @@
+{
+  "source_run": "/root/autodl-fs/rsi_medvqa/results/pilot_v2_20261229_184853",
+  "policy_sha256": "5c8057897d8ab5b670a9aa33eafa48ffc6c21d73b061f00f504f5386fdf07815",
+  "test_n": 200,
+  "seed": 42,
+  "fixed_output_contract": true,
+  "purpose": "frozen initial-vs-final test comparison"
+}

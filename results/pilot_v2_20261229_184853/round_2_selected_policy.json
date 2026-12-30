@@ -1,0 +1,4 @@
+{
+  "answer_instruction": "Carefully review the medical image and the question to confirm whether the described condition or feature exists. Provide a definitive yes or no response.",
+  "revision_instruction": "Verify the accuracy of the proposed yes/no answer by comparing it with the provided medical image and the question. Ensure the answer reflects the visual evidence correctly. Provide a yes or no response."
+}

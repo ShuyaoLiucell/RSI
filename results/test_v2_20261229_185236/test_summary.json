@@ -1,0 +1,30 @@
+{
+  "test_n": 200,
+  "initial_accuracy": 0.82,
+  "final_accuracy": 0.805,
+  "gain_percentage_points": -1.4999999999999902,
+  "corrected_count": 5,
+  "regressed_count": 8,
+  "both_correct": 156,
+  "both_wrong": 31,
+  "corrected_ids": [
+    "test_12064",
+    "test_12288",
+    "test_12317",
+    "test_12762",
+    "test_12797"
+  ],
+  "regressed_ids": [
+    "test_12011",
+    "test_12215",
+    "test_12287",
+    "test_12302",
+    "test_12361",
+    "test_12407",
+    "test_12467",
+    "test_12683"
+  ],
+  "calls": 800,
+  "test_evaluated": true,
+  "source_run": "/root/autodl-fs/rsi_medvqa/results/pilot_v2_20261229_184853"
+}

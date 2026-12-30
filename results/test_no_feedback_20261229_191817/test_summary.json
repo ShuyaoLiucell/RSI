@@ -1,0 +1,21 @@
+{
+  "test_n": 200,
+  "initial_accuracy": 0.82,
+  "final_accuracy": 0.82,
+  "gain_percentage_points": 0.0,
+  "corrected_count": 2,
+  "regressed_count": 2,
+  "both_correct": 162,
+  "both_wrong": 34,
+  "corrected_ids": [
+    "test_12317",
+    "test_12762"
+  ],
+  "regressed_ids": [
+    "test_12215",
+    "test_12438"
+  ],
+  "calls": 400,
+  "test_evaluated": true,
+  "source_run": "/root/autodl-fs/rsi_medvqa/results/no_feedback_20261229_190833"
+}

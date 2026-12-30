@@ -1,0 +1,8 @@
+{
+  "source_run": "/root/autodl-fs/rsi_medvqa/results/no_feedback_20261229_190833",
+  "policy_sha256": "61bf685a978524345d55d601d2ab2f660961a07b0dba7a8a9d32f6ff57853b68",
+  "test_n": 200,
+  "seed": 42,
+  "fixed_output_contract": true,
+  "purpose": "frozen initial-vs-final test comparison"
+}

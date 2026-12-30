@@ -1,0 +1,6 @@
+{
+  "source": "/root/autodl-fs/rsi_medvqa/results/test_v2_20261229_185236",
+  "manifest_matched": true,
+  "initial_policy_matched": true,
+  "note": "Reuse initial predictions from the same V2 protocol."
+}

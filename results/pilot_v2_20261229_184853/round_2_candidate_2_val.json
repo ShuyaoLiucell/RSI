@@ -1,0 +1,264 @@
+{
+  "complete": true,
+  "n": 32,
+  "accuracy": 0.71875,
+  "invalid": 0,
+  "records": [
+    {
+      "id": "val_10078",
+      "question": "Does the picture contain heart?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10162",
+      "question": "Is this a study of the chest?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10171",
+      "question": "Is this image taken via X-Ray?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10210",
+      "question": "Can mass be observed on the left lung in this picture?",
+      "reference": "yes",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10225",
+      "question": "Can mass be observed on the lower right lung in this picture?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10277",
+      "question": "Can pneumonia be observed on the lower right lung in this picture?",
+      "reference": "yes",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10313",
+      "question": "Is this image taken via CT?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10321",
+      "question": "Does the lung look abnormal?",
+      "reference": "yes",
+      "initial": "Yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10335",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10394",
+      "question": "Is this a study of the chest?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10411",
+      "question": "Is the lung abnormal?",
+      "reference": "no",
+      "initial": "Yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10412",
+      "question": "Can cardiomegaly be observed in this picture?",
+      "reference": "yes",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10473",
+      "question": "Is this a study of the chest?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10521",
+      "question": "Is there an esophagus in this image?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10522",
+      "question": "Does the humerus head exist in this picture?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10537",
+      "question": "Is this a CT scan?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10559",
+      "question": "Is this a study of the head?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10572",
+      "question": "Is this image taken via MRI?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10573",
+      "question": "Is this an MRI image with T1 weighted?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10641",
+      "question": "Is this a study of the pelvic cavity?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10654",
+      "question": "Is this an MRI image with T2 weighted?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10658",
+      "question": "Is this a study of the head?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10663",
+      "question": "Is this an MRI image with T1 weighted?",
+      "reference": "yes",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10674",
+      "question": "Is this a study of the head?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10699",
+      "question": "Does the temporal lobe appear in this image?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10709",
+      "question": "Is this a study of the abdomen?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_10755",
+      "question": "Does the ears exist in this picture?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "val_10839",
+      "question": "Are/Is there kidneys in the picture?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_9838",
+      "question": "Are there abnormalities in this image?",
+      "reference": "no",
+      "initial": "Yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_9840",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_9850",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "val_9932",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No",
+      "output": "No",
+      "prediction": "no"
+    }
+  ]
+}

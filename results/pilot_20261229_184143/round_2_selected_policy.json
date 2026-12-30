@@ -1,0 +1,4 @@
+{
+  "answer_instruction": "Answer the medical image question. Output only yes or no.",
+  "revision_instruction": "Check the proposed answer against the image. Output only yes or no."
+}

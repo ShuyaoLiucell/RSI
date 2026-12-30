@@ -1,0 +1,264 @@
+{
+  "complete": true,
+  "n": 32,
+  "accuracy": 0.0,
+  "invalid": 32,
+  "records": [
+    {
+      "id": "val_10078",
+      "question": "Does the picture contain heart?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image appears to be a cross-sectional view of the thoracic region, which",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10162",
+      "question": "Is this a study of the chest?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image provided is indeed a study of the chest. It appears to be a",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10171",
+      "question": "Is this image taken via X-Ray?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image provided is indeed an X-ray, as evidenced by the characteristic grayscale appearance",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10210",
+      "question": "Can mass be observed on the left lung in this picture?",
+      "reference": "yes",
+      "initial": "No.",
+      "output": "To determine if there is a mass visible on the left lung in the provided chest",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10225",
+      "question": "Can mass be observed on the lower right lung in this picture?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The proposed answer can be confirmed based on the visual evidence in the provided chest X",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10277",
+      "question": "Can pneumonia be observed on the lower right lung in this picture?",
+      "reference": "yes",
+      "initial": "No, there is no visible evidence of pneumonia in the lower right lung in this",
+      "output": "The proposed answer is correct based on the provided image. The chest X-ray shows",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10313",
+      "question": "Is this image taken via CT?",
+      "reference": "no",
+      "initial": "No.",
+      "output": "The image provided is indeed an X-ray, not a CT scan. The characteristics",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10321",
+      "question": "Does the lung look abnormal?",
+      "reference": "yes",
+      "initial": "Yes, the lung appears to have areas of increased opacity, which could be indicative",
+      "output": "The proposed answer is correct based on the visual evidence in the provided chest X-ray",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10335",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No, the lung appears to be unhealthy as there is evidence of consolidation in the",
+      "output": "The proposed answer suggests that the lung appears to be unhealthy due to evidence of consolidation",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10394",
+      "question": "Is this a study of the chest?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image provided is indeed a study of the chest. It is an X-ray",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10411",
+      "question": "Is the lung abnormal?",
+      "reference": "no",
+      "initial": "Yes, there appears to be an abnormality in the lung on the right side",
+      "output": "The X-ray image shows the thoracic cavity with the lungs, heart, and",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10412",
+      "question": "Can cardiomegaly be observed in this picture?",
+      "reference": "yes",
+      "initial": "No.",
+      "output": "To determine if cardiomegaly can be observed in the provided chest X-ray",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10473",
+      "question": "Is this a study of the chest?",
+      "reference": "no",
+      "initial": "No.",
+      "output": "The image appears to be a cross-sectional view, likely from a CT scan,",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10521",
+      "question": "Is there an esophagus in this image?",
+      "reference": "no",
+      "initial": "Yes.",
+      "output": "The image appears to be a cross-sectional view, likely from a medical imaging technique",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10522",
+      "question": "Does the humerus head exist in this picture?",
+      "reference": "no",
+      "initial": "No.",
+      "output": "The image appears to be a cross-sectional view of a human body, likely from",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10537",
+      "question": "Is this a CT scan?",
+      "reference": "no",
+      "initial": "No, this is not a CT scan. The image appears to be an MRI",
+      "output": "The proposed answer is correct. The image provided appears to be an MRI (M",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10559",
+      "question": "Is this a study of the head?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image provided appears to be a cross-sectional view of a brain, which is",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10572",
+      "question": "Is this image taken via MRI?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image appears to be a medical scan, which could potentially be an MRI (",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10573",
+      "question": "Is this an MRI image with T1 weighted?",
+      "reference": "no",
+      "initial": "No.",
+      "output": "To determine if the image is an MRI with T1 weighting, we need to",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10641",
+      "question": "Is this a study of the pelvic cavity?",
+      "reference": "no",
+      "initial": "No.",
+      "output": "The image provided appears to be a cross-sectional view of a brain, as indicated",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10654",
+      "question": "Is this an MRI image with T2 weighted?",
+      "reference": "no",
+      "initial": "No.",
+      "output": "The image provided appears to be a medical scan, likely an MRI (Magnetic",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10658",
+      "question": "Is this a study of the head?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image appears to be a medical scan, likely an MRI or CT scan,",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10663",
+      "question": "Is this an MRI image with T1 weighted?",
+      "reference": "yes",
+      "initial": "No.",
+      "output": "The image provided appears to be a grayscale representation of a brain, which could be",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10674",
+      "question": "Is this a study of the head?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image appears to be a cross-sectional view of a brain, which is part",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10699",
+      "question": "Does the temporal lobe appear in this image?",
+      "reference": "no",
+      "initial": "No.",
+      "output": "The image provided appears to be a cross-sectional view of the abdomen, likely from",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10709",
+      "question": "Is this a study of the abdomen?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image provided appears to be a cross-sectional view, likely from a computed tom",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10755",
+      "question": "Does the ears exist in this picture?",
+      "reference": "no",
+      "initial": "No.",
+      "output": "The image provided appears to be a medical scan, likely an axial slice from a",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_10839",
+      "question": "Are/Is there kidneys in the picture?",
+      "reference": "no",
+      "initial": "Yes, there appear to be kidneys in the picture. The image shows a cross",
+      "output": "The proposed answer is correct. The image appears to be a cross-sectional view of",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_9838",
+      "question": "Are there abnormalities in this image?",
+      "reference": "no",
+      "initial": "Yes, there appear to be abnormalities in this image. The liver shows heterogeneous signal",
+      "output": "The proposed answer is correct based on the provided image. The image appears to be",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_9840",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image appears to be an axial slice of a human abdomen, likely from an",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_9850",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "Yes.",
+      "output": "The image appears to be an MRI scan of the abdomen, which includes the liver",
+      "prediction": "invalid"
+    },
+    {
+      "id": "val_9932",
+      "question": "Is the lung healthy?",
+      "reference": "no",
+      "initial": "No, the lung appears to be unhealthy as there is evidence of opacities",
+      "output": "The proposed answer is correct based on the visual evidence in the image. The chest",
+      "prediction": "invalid"
+    }
+  ]
+}

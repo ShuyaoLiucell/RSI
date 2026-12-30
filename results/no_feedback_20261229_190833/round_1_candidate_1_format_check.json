@@ -1,0 +1,40 @@
+{
+  "complete": true,
+  "n": 4,
+  "accuracy": 0.75,
+  "invalid": 0,
+  "records": [
+    {
+      "id": "dev_1348",
+      "question": "Does the picture contain liver?",
+      "reference": "yes",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_1749",
+      "question": "Does the picture contain lung?",
+      "reference": "no",
+      "initial": "no",
+      "output": "no",
+      "prediction": "no"
+    },
+    {
+      "id": "dev_1787",
+      "question": "Does the picture contain spleen?",
+      "reference": "no",
+      "initial": "yes",
+      "output": "yes",
+      "prediction": "yes"
+    },
+    {
+      "id": "dev_1976",
+      "question": "Is the lung normal appearing?",
+      "reference": "no",
+      "initial": "No",
+      "output": "no",
+      "prediction": "no"
+    }
+  ]
+}
