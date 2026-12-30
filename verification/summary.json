@@ -1,0 +1,32 @@
+[
+  {
+    "method": "fixed",
+    "n": 200,
+    "first_correct": 166,
+    "final_correct": 164,
+    "accuracy": 0.82,
+    "revision_repairs": 1,
+    "revision_damages": 3,
+    "invalid": 0
+  },
+  {
+    "method": "feedback",
+    "n": 200,
+    "first_correct": 161,
+    "final_correct": 161,
+    "accuracy": 0.805,
+    "revision_repairs": 0,
+    "revision_damages": 0,
+    "invalid": 0
+  },
+  {
+    "method": "no_feedback",
+    "n": 200,
+    "first_correct": 164,
+    "final_correct": 164,
+    "accuracy": 0.82,
+    "revision_repairs": 0,
+    "revision_damages": 0,
+    "invalid": 0
+  }
+]
